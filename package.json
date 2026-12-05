@@ -1,0 +1,33 @@
+{
+  "name": "wameed",
+  "version": "1.0.0",
+  "description": "منصة وميض: دروس ودورات عربية في الذكاء الاصطناعي والروبوتيك",
+  "private": true,
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:init": "node db/init.js",
+    "seed": "node db/seed.js",
+    "seed:clear": "node db/seed.js --clear"
+  },
+  "dependencies": {
+    "@chargily/chargily-pay": "^2.1.0",
+    "bcrypt": "^5.1.1",
+    "compression": "^1.7.5",
+    "connect-pg-simple": "^10.0.0",
+    "dotenv": "^16.4.7",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "nodemailer": "^6.9.16",
+    "pdfkit": "^0.15.2",
+    "pg": "^8.13.1"
+  }
+}
